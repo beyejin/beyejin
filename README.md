@@ -1,6 +1,7 @@
 
 # 👋 Hi, I'm Yejin Han
 
+[![Card](https://img.shields.io/badge/%EC%A0%84%EC%9E%90%EB%AA%85%ED%95%A8-5B8FC4?style=flat-square)](https://beyejin.github.io/card)
 [![Blog](https://img.shields.io/badge/Blog-FF5A4A?style=flat-square&logo=tistory&logoColor=white)](https://zin-be.tistory.com/)
 [![Email](https://img.shields.io/badge/hanroona8844%40naver.com-03C75A?style=flat-square&logo=gmail&logoColor=white)](mailto:hanroona8844@naver.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn_YejinHan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ai-%EC%86%8C%ED%94%84%ED%84%B8%EC%9B%A8%EC%96%B4%ED%95%99%EB%B6%80-%EC%86%8C%ED%94%84%ED%84%B8%EC%9B%A8%EC%96%B4%EC%A0%84%EA%B3%B5-%ED%95%9C%EC%98%88%EC%A7%84-13a0023b8/)
